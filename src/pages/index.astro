@@ -12,6 +12,7 @@ import Card from "@/components/Card.astro";
 import LinkButton from "@/components/LinkButton.astro";
 
 import { getSortedPosts } from "@/utils/getSortedPosts";
+import { getPostsForLocale } from "@/utils/getPostPaths";
 import { useTranslations } from "@/i18n";
 import config from "@/config";
 
@@ -31,7 +32,7 @@ const posts = await getCollection("posts");
 
 // Ordenar y seleccionar las cinco más recientes.
 // También incluye las publicaciones marcadas como featured.
-const recentPosts = getSortedPosts(posts).slice(0, 5);
+const recentPosts = getSortedPosts(getPostsForLocale(posts, locale)).slice(0, 5);
 
 // Ruta de inicio correspondiente al idioma.
 const homePath = getRelativeLocaleUrl(locale, "");

@@ -10,12 +10,17 @@ import Footer from "@/components/Footer.astro";
 import Pagination from "@/components/Pagination.astro";
 import { getUniqueTags } from "@/utils/getUniqueTags";
 import { getSortedPosts } from "@/utils/getSortedPosts";
+import { getPostsForLocale } from "@/utils/getPostPaths";
 import { slugifyAll } from "@/utils/slugify";
 import { useTranslations } from "@/i18n";
 import config from "@/config";
 
-export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
-  const posts = await getCollection("posts", ({ data }) => !data.draft);
+export async function getLocalizedStaticPaths(
+  { paginate }: GetStaticPathsOptions,
+  locale: "es" | "en"
+) {
+  const allPosts = await getCollection("posts", ({ data }) => !data.draft);
+  const posts = getPostsForLocale(allPosts, locale);
   const tags = getUniqueTags(posts);
 
   return tags.flatMap(({ tag, tagName }) => {
@@ -29,6 +34,10 @@ export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
       pageSize: config.posts.perPage,
     });
   });
+}
+
+export async function getStaticPaths(options: GetStaticPathsOptions) {
+  return getLocalizedStaticPaths(options, "es");
 }
 
 const { page, tagName } = Astro.props;

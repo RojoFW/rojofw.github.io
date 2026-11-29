@@ -1,6 +1,9 @@
 
 ---
 import { getRelativeLocaleUrl } from "astro:i18n";
+import { getCollection } from "astro:content";
+import { getPostLocale, getPostSlug } from "@/utils/getPostPaths";
+import { postFilter } from "@/utils/postFilter";
 import { useTranslations } from "@/i18n";
 import { stripBase, stripLocale } from "@/utils/withBase";
 import config from "@/config";
@@ -25,9 +28,16 @@ const targetLocale = locale === "es" ? "en" : "es";
 
 // Conservar la página actual cuando exista
 // su equivalente en el otro idioma.
+const translatedPost = path.startsWith("/posts/") &&
+  (await getCollection("posts")).some(post =>
+    getPostLocale(post) === targetLocale &&
+    postFilter(post) &&
+    `/posts${getPostSlug(post.id, post.filePath)}` === path
+  );
+
 const targetUrl = getRelativeLocaleUrl(
   targetLocale,
-  hasCounterpart ? path.slice(1) : ""
+  hasCounterpart || translatedPost ? path.slice(1) : ""
 );
 
 const label = locale === "es" ? "ES" : "EN";
