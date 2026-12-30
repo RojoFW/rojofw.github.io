@@ -196,7 +196,7 @@ La captura siguiente muestra el **saldo que presentó la interfaz** después de 
 
 ![Saldo mostrado en el panel después de la prueba de referidos](../../assets/images/blog/adselect/ingresos.png)
 
-Y listo, ¿tenemos **470 dólares**? Jeje... si realmente fuese tan fácil. **Solo faltaría «retirarlos».**
+Y listo, ¿tenemos **420 dólares**? Jeje... si realmente fuese tan fácil. **Solo faltaría «retirarlos».**
 
 Esa fue precisamente la parte más reveladora: el sistema podía mostrar recompensas originadas por registros repetidos, pero **un saldo en una base de datos no equivale a dinero disponible ni a un retiro real**. La prueba muestra una debilidad aparente en el cómputo de referidos; no demuestra que se completara un cobro y tampoco permite saber si el backend anularía después esos registros.
 
@@ -207,7 +207,7 @@ Aun con esa limitación, el resultado es grave desde el punto de vista de la con
 El parecido visual y funcional con **XenPaid**, una plataforma anterior que ya no estaba disponible durante mi revisión, fue otra alarma. Mi impresión es que AdSelect retomaba el mismo libreto: anuncios, recompensas, referidos y la expectativa de acumular dinero que supuestamente se podría retirar después.
 
 
-![Comparativa pendiente: dashboard de XenPaid frente al de AdSelect](../../assets/images/blog/adselect/comparativa_adselect_xenpaid.png)
+![Páginas de AdSelect, a la izquierda, y XenPaid, a la derecha](../../assets/images/blog/adselect/comparativa_adselect_xenpaid.png)
 
 No necesito afirmar que los dos sitios pertenecían a las mismas personas para considerarlo relevante. Mi crítica va al **modelo que se repetía** y a la ausencia de una explicación convincente sobre la procedencia del dinero que se prometía repartir.
 

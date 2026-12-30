@@ -196,7 +196,7 @@ The next screenshot shows **the balance displayed by the interface** after the t
 
 ![Balance shown on the dashboard after the referral test](../../../assets/images/blog/adselect/ingresos.png)
 
-So, do we have **$470**? Heh... if only it were that easy. **All that remained was to “withdraw” it.**
+So, do we have **$420**? Heh... if only it were that easy. **All that remained was to “withdraw” it.**
 
 That was the most revealing part: the system could display rewards originating from repeated registrations, but **a balance in a database is not the same as available money or a real withdrawal**. The test suggests an apparent weakness in referral accounting; it does not show that a payment was completed, nor does it tell us whether the backend would later invalidate those registrations.
 
@@ -207,7 +207,7 @@ Even with that limitation, the result is serious from a trust perspective: if a 
 The visual and functional similarity to **XenPaid**, an earlier platform that was no longer available during my review, was another warning sign. My impression is that AdSelect followed the same playbook: ads, rewards, referrals, and the expectation of accumulating money that could supposedly be withdrawn later.
 
 
-![Pending comparison: XenPaid and AdSelect dashboards](../../../assets/images/blog/adselect/comparativa_adselect_xenpaid.png)
+![AdSelect page on the left and XenPaid page on the right](../../../assets/images/blog/adselect/comparativa_adselect_xenpaid.png)
 
 I do not need to claim that both sites belonged to the same people for this to matter. My criticism concerns **the repeated model** and the absence of a convincing explanation of where the promised payouts would come from.
 
