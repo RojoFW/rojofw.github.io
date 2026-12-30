@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" font-family="'Noto Sans', system-ui, 'DejaVu Sans', sans-serif"><title>Three ways in without paying</title><desc>A doorman guards a building and calls the front office. The check can be fooled by swapping the doorman, impersonating the office or changing the house rules.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf9f5"/><stop offset="1" stop-color="#f5e9e4"/></linearGradient>
+<linearGradient id="hood" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b92a45"/><stop offset="1" stop-color="#6f1024"/></linearGradient>
+<linearGradient id="rack" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4c4a5c"/><stop offset="1" stop-color="#34323f"/></linearGradient>
+<linearGradient id="carton" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6c39c"/><stop offset="1" stop-color="#c99b6e"/></linearGradient>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#5b2a35" flood-opacity=".2"/></filter>
+<marker id="m34323f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#34323f"/></marker><marker id="m9e1b32" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9e1b32"/></marker><marker id="m7a5f66" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a5f66"/></marker></defs>
+<rect width="1200" height="700" rx="22" fill="url(#bg)"/>
+<text x="60" y="80" font-size="46" fill="#251d20" font-weight="800" text-anchor="start">Three ways in without paying</text>
+<g transform="translate(90 0)"><g filter="url(#s)"><path d="M610 200h350v350h-350z" fill="#e7d3cc"/><path d="M590 200l195-85l195 85z" fill="#9e1b32"/></g>
+<g fill="#fffaf5" stroke="#c9a9a4" stroke-width="4"><rect x="645" y="235" width="62" height="70" rx="5"/><rect x="755" y="235" width="62" height="70" rx="5"/><rect x="865" y="235" width="62" height="70" rx="5"/><rect x="865" y="350" width="62" height="70" rx="5"/></g>
+<path d="M655 550v-150a55 55 0 0 1 110 0v150z" fill="#5b2a35"/><circle cx="745" cy="465" r="6" fill="#f3dfc4"/></g><path d="M40 550h1120" stroke="#d6bfb8" stroke-width="6" stroke-linecap="round"/>
+<g transform="translate(520 428) rotate(0) scale(1)" filter="url(#s)"><path d="M-98 122c0-76 32-104 74-110h48c42 6 74 34 74 110z" fill="#3d5a80"/><path d="M-19-22h38v38q-19 20-38 0z" fill="#d9a585"/><ellipse cx="0" cy="-66" rx="43" ry="50" fill="#e8b999"/><path d="M-46-70c-4-66 96-66 92 0c-14-6-22-20-26-30c-14 14-42 20-66 30z" fill="#3b2a26"/><circle cx="-16" cy="-60" r="4.5" fill="#251d20"/><circle cx="16" cy="-60" r="4.5" fill="#251d20"/><path d="M-12-38q12 9 24 0" stroke="#8b4c3f" stroke-width="3.5" fill="none" stroke-linecap="round"/></g>
+<path d="M473 345c2-50 92-50 94 0z" fill="#27405f"/><path d="M462 346h116" stroke="#1a2c44" stroke-width="9" stroke-linecap="round"/>
+<g transform="translate(170 425) rotate(0) scale(0.9)" filter="url(#s)"><rect x="-75" y="-130" width="150" height="260" rx="14" fill="url(#rack)"/><rect x="-59" y="-110" width="118" height="46" rx="6" fill="#6a6880"/><circle cx="-41" cy="-87" r="6" fill="#7fd6a8"/><path d="M-16 -87h58" stroke="#a3a1b5" stroke-width="5" stroke-linecap="round"/><rect x="-59" y="-52" width="118" height="46" rx="6" fill="#6a6880"/><circle cx="-41" cy="-29" r="6" fill="#7fd6a8"/><path d="M-16 -29h58" stroke="#a3a1b5" stroke-width="5" stroke-linecap="round"/><rect x="-59" y="6" width="118" height="46" rx="6" fill="#6a6880"/><circle cx="-41" cy="29" r="6" fill="#7fd6a8"/><path d="M-16 29h58" stroke="#a3a1b5" stroke-width="5" stroke-linecap="round"/><rect x="-59" y="64" width="118" height="46" rx="6" fill="#6a6880"/><circle cx="-41" cy="87" r="6" fill="#7fd6a8"/><path d="M-16 87h58" stroke="#a3a1b5" stroke-width="5" stroke-linecap="round"/></g>
+<path d="M405 330C355 285 305 285 255 325" fill="none" stroke="#34323f" stroke-width="5" stroke-linecap="round" marker-end="url(#m34323f)"/>
+<text x="330" y="268" font-size="36" fill="#34323f" font-weight="700" text-anchor="middle">Paid?</text>
+<text x="185" y="605" font-size="38" fill="#34323f" font-weight="800" text-anchor="middle">The office</text>
+<text x="185" y="650" font-size="32" fill="#7a5f66" font-weight="500" text-anchor="middle">fake Google Play</text>
+<text x="520" y="605" font-size="38" fill="#34323f" font-weight="800" text-anchor="middle">The doorman</text>
+<text x="520" y="650" font-size="32" fill="#7a5f66" font-weight="500" text-anchor="middle">modify the app</text>
+<text x="875" y="605" font-size="38" fill="#9e1b32" font-weight="800" text-anchor="middle">The rules</text>
+<text x="875" y="650" font-size="32" fill="#7a5f66" font-weight="500" text-anchor="middle">modify Android</text>
+</svg>

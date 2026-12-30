@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" font-family="'Noto Sans', system-ui, 'DejaVu Sans', sans-serif"><title>The scale ignores the seal</title><desc>A balanced scale holding two identical parcels. One seal is intact and the other is broken.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf9f5"/><stop offset="1" stop-color="#f5e9e4"/></linearGradient>
+<linearGradient id="hood" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b92a45"/><stop offset="1" stop-color="#6f1024"/></linearGradient>
+<linearGradient id="rack" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4c4a5c"/><stop offset="1" stop-color="#34323f"/></linearGradient>
+<linearGradient id="carton" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6c39c"/><stop offset="1" stop-color="#c99b6e"/></linearGradient>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#5b2a35" flood-opacity=".2"/></filter>
+<marker id="m34323f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#34323f"/></marker><marker id="m9e1b32" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9e1b32"/></marker><marker id="m7a5f66" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a5f66"/></marker></defs>
+<rect width="1200" height="630" rx="22" fill="url(#bg)"/>
+<text x="60" y="80" font-size="46" fill="#251d20" font-weight="800" text-anchor="start">The scale ignores the seal</text>
+<g filter="url(#s)"><path d="M592 170h16v330h-16z" fill="#34323f"/><path d="M490 520q110-52 220 0z" fill="#34323f"/><path d="M270 178h660" stroke="#34323f" stroke-width="14" stroke-linecap="round"/><circle cx="600" cy="176" r="22" fill="#c99b6e"/></g>
+<g stroke="#8b8799" stroke-width="4" fill="none"><path d="M280 184L170 402M280 184L390 402M920 184L810 402M920 184L1030 402"/></g>
+<g fill="#5c5a6b"><path d="M150 402h260q-24 44-130 44t-130-44z"/><path d="M790 402h260q-24 44-130 44t-130-44z"/></g>
+<g transform="translate(280 335) rotate(0) scale(1.2)" filter="url(#s)"><rect x="-75" y="-55" width="150" height="110" rx="8" fill="url(#carton)"/><rect x="-13" y="-55" width="26" height="110" fill="#f3dfc4" opacity=".75"/><circle r="25" cy="4" fill="#2f6b4f" stroke="#fff" stroke-width="4"/><path d="M-11 5l8 8l15-17" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(920 335) rotate(0) scale(1.2)" filter="url(#s)"><rect x="-75" y="-55" width="150" height="110" rx="8" fill="url(#carton)"/><rect x="-13" y="-55" width="26" height="110" fill="#f3dfc4" opacity=".75"/><path d="M-4-21a25 25 0 1 0 -3 50l7-16l-9-10l10-11z" fill="#9e1b32" stroke="#fff" stroke-width="4"/><path d="M10-20a25 25 0 0 1 5 47l-2-14l9-11l-13-9z" fill="#9e1b32" stroke="#fff" stroke-width="4" transform="translate(5 3) rotate(9)"/></g>
+<text x="280" y="498" font-size="38" fill="#2f6b4f" font-weight="800" text-anchor="middle">Original</text>
+<text x="920" y="498" font-size="38" fill="#9e1b32" font-weight="800" text-anchor="middle">Swapped</text>
+<text x="600" y="592" font-size="32" fill="#7a5f66" font-weight="500" text-anchor="middle">weight = file size   ·   seal = digital signature</text>
+</svg>
